@@ -1,0 +1,1 @@
+{"name": "小账本", "short_name": "小账本", "start_url": "./", "display": "standalone", "background_color": "#eef4f0", "theme_color": "#0f6b50", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
